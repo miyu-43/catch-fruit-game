@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f8f3">
+  <meta name="description" content="接住好心情！一款轻松清新的接物小游戏。">
+  <title>接住好心情 · 轻松接物小游戏</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="接住好心情主页"><span class="brand-mark">✿</span> 慢慢玩</a>
+      <span class="top-note">今天也要接住一点好心情</span>
+      <button class="sound-button" id="soundButton" type="button" aria-label="开启音效" title="音效开关">♪</button>
+    </header>
+
+    <section class="game-layout" aria-label="接住好心情游戏">
+      <aside class="intro">
+        <div class="eyebrow"><span></span> A LITTLE HAPPY GAME</div>
+        <h1>接住<br><em>好心情</em></h1>
+        <p class="subtitle">小小篮子，大大快乐。<br>把今天的好东西都接住吧！</p>
+        <div class="howto"><span class="howto-icon">☝️</span><div><strong>怎么玩</strong><p>用 ← → 或 A / D 移动篮子<br>手机上按住并拖动篮子</p></div></div>
+        <div class="best-card"><span class="best-icon">🏅</span><div><small>你的最佳纪录</small><strong><span id="bestScore">0</span><small> 分</small></strong></div><span class="sparkle">✦</span></div>
+        <p class="tiny-note">🍓 草莓 +10　·　🍋 柠檬 +10　·　🌧️ 乌云要躲开</p>
+      </aside>
+
+      <section class="play-card" aria-label="游戏区域">
+        <div class="hud">
+          <div class="hud-stat"><span>得分</span><strong id="score">000</strong></div>
+          <div class="round-label"><span class="live-dot"></span><span id="roundText">准备好了吗？</span></div>
+          <div class="hud-stat lives-stat"><span>爱心</span><strong id="lives">❤️❤️❤️</strong></div>
+        </div>
+        <div class="arena" id="arena" aria-label="游戏画布，移动篮子接住掉落物">
+          <div class="sun-glow"></div>
+          <div class="cloud cloud-one">☁️</div><div class="cloud cloud-two">☁️</div>
+          <div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="ground"></div>
+          <div class="basket" id="basket" aria-label="接物篮子"><span>🧺</span></div>
+          <div class="overlay" id="overlay">
+            <div class="overlay-card">
+              <div class="overlay-flower">🌼</div>
+              <h2 id="overlayTitle">准备好接住快乐了吗？</h2>
+              <p id="overlayText">接住水果，躲开乌云。看看你能拿到多少分！</p>
+              <button class="start-button" id="startButton" type="button">开始游戏 <span>→</span></button>
+              <small>一局约 45 秒 · 随时可以重来</small>
+            </div>
+          </div>
+        </div>
+        <div class="mobile-controls" aria-label="移动控制"><button type="button" id="leftButton" aria-label="向左移动">←</button><span>按住移动篮子</span><button type="button" id="rightButton" aria-label="向右移动">→</button></div>
+        <div class="card-footer"><span><i>✦</i> 慢一点也没关系</span><span>收集快乐 <b>·</b> 躲开乌云</span></div>
+      </section>
+    </section>
+    <footer class="page-footer">用一小会儿，给心情放个晴 ☀️</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
